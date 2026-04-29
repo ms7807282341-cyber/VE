@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohit Sharma | Video Editor</title>
+    <style>
+        /* General Setup */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Profile Card Container */
+        .profile-container {
+            background-color: #1e1e1e;
+            width: 100%;
+            max-width: 400px; /* Keeps it looking like an app on desktop */
+            border-radius: 20px;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Profile Picture */
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #00e5ff;
+            margin-bottom: 20px;
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
+        }
+
+        /* Text Styles */
+        h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .creator-id {
+            color: #aaaaaa;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .bio {
+            font-size: 15px;
+            line-height: 1.5;
+            color: #dddddd;
+            margin-bottom: 15px;
+            padding: 0 10px;
+        }
+
+        .highlight {
+            color: #00e5ff;
+            font-weight: bold;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        /* Button Styles */
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: block;
+            padding: 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.02);
+            opacity: 0.9;
+        }
+
+        /* Specific Button Colors */
+        .instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+
+        .youtube {
+            background-color: #ff0000;
+        }
+
+        .whatsapp {
+            background-color: #25d366;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <img src="MM.jpg" alt="Profile Picture" class="profile-pic">
+        
+        <h1>Mohit Sharma</h1>
+        <p class="creator-id">@mohit_sharma_0609</p>
+        
+        <p class="bio">
+            I am a professional editor specializing in high-energy edits, action/real-life fights, TikToks, YouTube shorts, and Instagram Reels.
+        </p>
+        <span class="highlight">DM for Paid Edits!</span>
+
+        <div class="links">
+            <a href="https://instagram.com/mohit_sharma_0609" target="_blank" class="btn instagram">Follow on Instagram</a>
+            
+            <a href="https://youtube.com/@pakusenpai?si=j2GEI3b7SeWcft9l" target="_blank" class="btn youtube">Subscribe on YouTube</a>
+            
+            <a href="https://wa.me/919418602229?text=Hi%20Mohit,%20I%20am%20interested%20in%20a%20paid%20edit!" target="_blank" class="btn whatsapp">Contact on WhatsApp</a>
+        </div>
+    </div>
+
+    <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-analytics.js";
+        
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+          apiKey: "AIzaSyA3qRGgNLg0HI34ZvYqwP0H7X01-woMIIM",
+          authDomain: "starv-68fb7.firebaseapp.com",
+          databaseURL: "https://starv-68fb7-default-rtdb.firebaseio.com",
+          projectId: "starv-68fb7",
+          storageBucket: "starv-68fb7.firebasestorage.app",
+          messagingSenderId: "540497951589",
+          appId: "1:540497951589:web:1afa3f8a6907557dc47f8c",
+          measurementId: "G-46WPL2GJ8C"
+        };
+        
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
+    </script>
+
+</body>
+</html>
